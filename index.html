@@ -1,0 +1,166 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>크레옹, 내 폴더에 남는 Markdown 노트 앱</title>
+<meta name="description" content="크레옹은 iPhone, iPad, Mac과 터미널에서 같은 폴더를 쓰는 Markdown 노트 앱입니다. 노트는 내 폴더에 파일 그대로 남습니다.">
+<meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#171615" media="(prefers-color-scheme: dark)">
+<link rel="canonical" href="https://pages.y7k.kr/creong-home/">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="ko_KR">
+<meta property="og:site_name" content="크레옹">
+<meta property="og:title" content="크레옹, 내 폴더에 남는 Markdown 노트 앱">
+<meta property="og:description" content="iPhone, iPad, Mac과 터미널에서 같은 폴더를 씁니다. 노트는 내 폴더에 파일 그대로 남습니다.">
+<meta property="og:url" content="https://pages.y7k.kr/creong-home/">
+<meta property="og:image" content="https://pages.y7k.kr/creong-home/assets/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="크레용을 문 아기 사자 아이콘과 크레옹 소개 문구">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="assets/cub-small.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+<link rel="stylesheet" href="assets/site.css">
+</head>
+<body>
+<a class="skip" href="#main">본문으로 건너뛰기</a>
+<header class="site-head">
+  <div class="wrap">
+    <a class="name" href="./" aria-current="page">크레옹</a>
+    <nav aria-label="주요 메뉴"><a href="server/">서버 설치</a></nav>
+  </div>
+</header>
+
+<main id="main">
+  <div class="wrap hero">
+    <div>
+      <picture>
+        <source srcset="assets/app-icon-dark.svg" media="(prefers-color-scheme: dark)">
+        <img class="app-icon" src="assets/app-icon-flat.svg" width="72" height="72" alt="크레옹 앱 아이콘, 크레용을 가로로 문 아기 사자">
+      </picture>
+      <h1><span>느린 로딩도,</span> <span>복잡한 설정도,</span> <span>내 기록을 가두는 서비스도.</span> <span>다 물어뜯어 버려.</span></h1>
+      <p class="lead">강력하고 빠른 노트 앱. 모든 기록은 온전히 당신의 것.</p>
+      <a class="button" href="server/">서버 설치 안내 보기</a>
+      <p class="status">iPhone, iPad, Mac용 앱은 출시 준비 중입니다.</p>
+    </div>
+    <figure class="shot">
+      <picture>
+        <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/shots/editor-narrow-dark.png" width="1100" height="900">
+        <source media="(max-width: 600px)" srcset="assets/shots/editor-narrow-light.png" width="1100" height="900">
+        <source media="(prefers-color-scheme: dark)" srcset="assets/shots/editor-dark.png" width="1600" height="1160">
+        <img src="assets/shots/editor-light.png" width="1600" height="1160" alt="크레옹 Mac 편집기에서 연 여행 노트 ‘통영에서 사흘’. 제목, 링크, 인용, 목록, 체크박스가 서식이 적용된 모습으로 보인다.">
+      </picture>
+      <figcaption>Mac 편집기. 서식을 바로 보면서 쓰고, 파일에는 Markdown으로 저장합니다.</figcaption>
+    </figure>
+  </div>
+
+  <section class="part" aria-labelledby="files">
+    <div class="wrap">
+      <div class="prose">
+        <h2 id="files">노트는 내 폴더에 있는 파일입니다</h2>
+        <p>노트 하나가 Markdown 파일 하나입니다. 크레옹을 쓰지 않는 날에도 다른 편집기로 열 수 있습니다. 날짜와 상태, 태그는 노트 옆의 숨김 파일에 따로 두어 본문에 섞이지 않습니다.</p>
+        <p>폴더를 옮기거나 백업할 때는 숨김 파일까지 함께 복사하세요.</p>
+      </div>
+      <div class="same">
+        <figure>
+          <div class="code"><pre tabindex="0" role="region" aria-label="폴더에 저장된 파일 목록"><code>내 노트/
+  .장보기.md.yaml
+  장보기.md
+  여행/
+    .옮겨 적은 문장.md.yaml
+    옮겨 적은 문장.md
+    .통영에서 사흘.md.yaml
+    통영에서 사흘.md
+    통영에서 사흘/
+      .배 시간.md.yaml
+      배 시간.md</code></pre></div>
+          <figcaption>폴더 안의 파일</figcaption>
+        </figure>
+        <figure class="shot">
+          <picture>
+            <source media="(prefers-color-scheme: dark)" srcset="assets/shots/list-dark.png">
+            <img src="assets/shots/list-light.png" width="264" height="240" loading="lazy" alt="같은 폴더를 연 크레옹의 노트 목록. 여행 폴더 아래에 ‘옮겨 적은 문장’, ‘통영에서 사흘’, ‘배 시간’이 있고 그 밑에 ‘장보기’가 있다.">
+          </picture>
+          <figcaption>앱에서 본 같은 폴더. 화면 언어는 영어입니다.</figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <section class="part" aria-labelledby="devices">
+    <div class="wrap split">
+      <div class="prose">
+        <h2 id="devices">iPhone, iPad, Mac, 터미널에서 씁니다</h2>
+        <p>앱에서 쓰던 노트를 터미널에서 이어 씁니다. 폴더 경로만 알려 주면 같은 노트를 찾고 고칠 수 있습니다. 제목의 일부나 초성만 입력해도 찾습니다.</p>
+        <div class="code"><pre tabindex="0" role="region" aria-label="터미널 명령 예시"><code>creong --root ~/"내 노트" find 'ㅌㅇ'
+creong --root ~/"내 노트" edit '장보기.md'
+creong --root ~/"내 노트" tui</code></pre></div>
+        <p><code>edit</code>는 평소 쓰는 편집기로 노트를 엽니다. <code>tui</code>는 Vim처럼 키보드로 움직이는 목록 화면입니다.</p>
+      </div>
+      <figure class="shot">
+        <picture>
+          <source media="(prefers-color-scheme: dark)" srcset="assets/shots/palette-dark.png">
+          <img src="assets/shots/palette-light.png" width="1120" height="920" loading="lazy" alt="Mac의 검색 창. 위에는 ‘장보기’, ‘통영에서 사흘’ 같은 노트가, 아래에는 새 노트와 파일 첨부 같은 명령이 나온다.">
+        </picture>
+        <figcaption>Mac에서 노트와 명령을 한곳에서 찾는 창. 화면 언어는 영어입니다.</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section class="part" aria-labelledby="storage">
+    <div class="wrap">
+      <div class="prose">
+        <h2 id="storage">저장할 곳은 직접 고릅니다</h2>
+        <p>보관함마다 세 가지 중 하나를 고릅니다. 어느 쪽이든 오프라인에서 쓸 수 있습니다. 크레옹 계정을 만들 필요는 없습니다.</p>
+      </div>
+      <dl class="rows">
+        <div><dt>이 기기만</dt><dd>고른 폴더에만 저장하고 어디로도 보내지 않습니다.</dd></div>
+        <div><dt>iCloud Drive</dt><dd>iCloud Drive 안의 폴더를 고르면 기기 사이 전송은 운영체제가 맡습니다.</dd></div>
+        <div><dt>셀프호스트 서버</dt><dd>직접 운영하는 서버와 동기화합니다. 바뀐 파일만 주고받습니다. <a href="server/#install">설치 방법</a>은 Docker 기준으로 적어 두었습니다.</dd></div>
+      </dl>
+    </div>
+  </section>
+
+  <section class="part" aria-labelledby="merge">
+    <div class="wrap">
+      <div class="prose">
+        <h2 id="merge">두 기기에서 고친 노트를 합칩니다</h2>
+        <p>셀프호스트 서버를 쓰면 두 기기에서 따로 고친 내용이 한 노트에 모입니다. 같은 줄이라도 서로 다른 낱말을 고쳤다면 둘 다 반영합니다. 같은 낱말을 다르게 고쳤을 때는 두 줄을 모두 남깁니다.</p>
+      </div>
+      <dl class="rows">
+        <div><dt>iPhone에서 고친 줄</dt><dd>안건은 두 가지다.</dd></div>
+        <div><dt>Mac에서 고친 줄</dt><dd>안건은 세 가지다.</dd></div>
+        <div><dt>합친 노트</dt><dd>안건은 두 가지다.<br>안건은 세 가지다.</dd></div>
+      </dl>
+      <div class="prose">
+        <p>양쪽에서 통째로 다시 쓴 노트와 2MB가 넘는 노트, 첨부 파일은 합치지 않습니다. 서버 내용을 사본으로 받아 두니 비교해 보고 고르면 됩니다.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="part" aria-labelledby="export">
+    <div class="wrap split">
+      <div class="prose">
+        <h2 id="export">언제든 꺼낼 수 있습니다</h2>
+        <p>노트를 Markdown, 일반 텍스트, HTML, PDF로 내보냅니다. 첨부와 속성까지 담은 폴더로도 꺼낼 수 있습니다. PDF에는 글만 들어가고 첨부 이미지는 빠집니다.</p>
+        <p>Markdown과 HTML 파일은 새 노트로 가져옵니다. 노션에서 Markdown 및 CSV로 내보낸 폴더도 별도 보관함으로 옮길 수 있습니다.</p>
+      </div>
+      <div class="prose">
+        <h2>Siri와 AI 도구는 허용한 만큼만 봅니다</h2>
+        <p>Siri와 단축어는 처음에 꺼져 있습니다. 기기와 보관함마다 따로 켭니다.</p>
+        <p>AI 도구는 MCP로 연결합니다. 연결할 때 지정한 노트만 보이고, 고치기는 노트마다 따로 허용합니다. 외부 모델을 쓰는 도구라면 허용한 노트의 내용이 밖으로 전송될 수 있습니다.</p>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-foot">
+  <div class="wrap">
+    <span>크레옹 Creong</span>
+    <a href="server/">서버 설치 안내</a>
+    <a href="fonts/OFL.txt">Pretendard 글꼴 라이선스</a>
+  </div>
+</footer>
+</body>
+</html>

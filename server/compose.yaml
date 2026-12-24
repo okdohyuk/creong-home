@@ -1,0 +1,16 @@
+services:
+  creong:
+    image: okdohyuk/creong-server:1
+    restart: unless-stopped
+    read_only: true
+    cap_drop: [ALL]
+    security_opt: ["no-new-privileges:true"]
+    environment:
+      CREONG_TOKEN: ${CREONG_TOKEN:?.env에 CREONG_TOKEN을 넣어 주세요}
+    ports:
+      - "127.0.0.1:3000:3000"
+    volumes:
+      - creong-data:/data
+volumes:
+  creong-data:
+    name: creong-data
