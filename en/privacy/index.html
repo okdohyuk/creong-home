@@ -13,13 +13,24 @@
 <link rel="icon" href="../../assets/cub-small.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="../../assets/apple-touch-icon.png">
 <link rel="stylesheet" href="../../assets/site.css">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="en_US">
+<meta property="og:locale:alternate" content="ko_KR">
+<meta property="og:site_name" content="Creong">
+<meta property="og:title" content="Privacy Policy - Creong">
+<meta property="og:description" content="Creong does not send your notes to the developer. This page explains what the app stores, where, and when it uses the network.">
+<meta property="og:url" content="https://pages.y7k.kr/creong-home/en/privacy/">
+<meta property="og:image" content="https://pages.y7k.kr/creong-home/assets/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
 <header class="site-head">
   <div class="wrap">
-    <a class="name" href="../../">Creong</a>
-    <nav aria-label="Main menu"><a href="../support/">Support</a><a href="../privacy/" aria-current="page">Privacy</a></nav>
+    <a class="name" href="../">Creong</a>
+    <nav aria-label="Main menu"><a href="../support/">Support</a><a href="../privacy/" aria-current="page">Privacy</a><a href="../../privacy/" lang="ko" hreflang="ko">한국어</a></nav>
   </div>
 </header>
 
@@ -64,7 +75,10 @@
 
     <section aria-labelledby="support">
       <h2 id="support">Support and diagnostic logs</h2>
-      <p>A diagnostic log contains only the app and system versions, the storage type and the sync status. It is not sent unless you share it.</p>
+      <p>In app version 1.0, diagnostic logs contain only the app version and build number, the operating system version, the storage method, the save and sync status, and recent changes to those statuses.</p>
+      <p>Starting in app version 1.1, logs record the device model, app version and build number, operating system version, the device’s time zone offset from UTC, the storage method and save status, and the number of notes and folders. They also record the sync status, the time of the last sync, how many files and bytes were transferred, the number of conflicts, and the size of each saved note and how long saving took. If you use a self-hosted server, the logs record its version and whether the app connects over HTTP or HTTPS.</p>
+      <p>Logs include the network type, such as Wi-Fi or cellular, and the outcome, amount of data sent and received, and duration of logged requests. They also include error types and codes, where in the app’s code an error occurred, and the times when the app starts, comes to the foreground or goes into the background. Instead of file names or paths, the app uses temporary tags that identify the same file only within a single run.</p>
+      <p>Neither version includes note titles or contents, server addresses, tokens, or IP addresses in diagnostic logs. Version 1.1 keeps up to about 4 MB of logs in the device’s cache, and the same entries go to the operating system’s log. In both versions, logs leave your device only when you choose to share them.</p>
       <p>If you email us, your address and message are used only to reply. We delete them if you ask.</p>
       <p>If you share analytics with app developers in your device settings, Apple may give the developer crash reports. You can turn that off on your device at any time.</p>
     </section>
@@ -82,14 +96,14 @@
     <section aria-labelledby="contact">
       <h2 id="contact">Contact</h2>
       <p>Dohyuk You, <a href="mailto:okdohyuk@gmail.com">okdohyuk@gmail.com</a></p>
-      <p>Effective December 24, 2026. Changes are posted on this page with a new date.</p>
+      <p>Revised December 28, 2026. Changes are posted on this page with a new date.</p>
     </section>
   </article>
 </main>
 
 <footer class="site-foot">
   <div class="wrap">
-    <a href="../../">About Creong (Korean)</a>
+    <a href="../">About Creong</a>
     <a href="../../privacy/" lang="ko" hreflang="ko">한국어</a>
     <a href="../../fonts/OFL.txt">Pretendard font license</a>
   </div>

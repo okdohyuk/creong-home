@@ -1,0 +1,172 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Creong, Markdown notes that live in your own folder</title>
+<meta name="description" content="Creong is a Markdown notes app for iPhone, iPad, Mac, and the terminal. Your notes stay in your folder as ordinary files.">
+<meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#171615" media="(prefers-color-scheme: dark)">
+<link rel="canonical" href="https://pages.y7k.kr/creong-home/en/">
+<link rel="alternate" hreflang="ko" href="https://pages.y7k.kr/creong-home/">
+<link rel="alternate" hreflang="en" href="https://pages.y7k.kr/creong-home/en/">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="en_US">
+<meta property="og:locale:alternate" content="ko_KR">
+<meta property="og:site_name" content="Creong">
+<meta property="og:title" content="Creong, Markdown notes that live in your own folder">
+<meta property="og:description" content="Use the same folder on iPhone, iPad, Mac, and in the terminal. Your notes stay in your folder as ordinary files.">
+<meta property="og:url" content="https://pages.y7k.kr/creong-home/en/">
+<meta property="og:image" content="https://pages.y7k.kr/creong-home/assets/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Creong wordmark and a lion cub holding a crayon">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../assets/cub-small.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="../assets/apple-touch-icon.png">
+<link rel="stylesheet" href="../assets/site.css">
+<script type="module" src="../assets/release.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-head">
+  <div class="wrap">
+    <a class="name" href="./" aria-current="page">Creong</a>
+    <nav aria-label="Main menu"><a href="server/">Server setup</a><a href="support/">Support</a><a href="../" lang="ko" hreflang="ko">한국어</a></nav>
+  </div>
+</header>
+
+<main id="main">
+  <div class="wrap hero">
+    <div>
+      <picture>
+        <source srcset="../assets/app-icon-dark.svg" media="(prefers-color-scheme: dark)">
+        <img class="app-icon" src="../assets/app-icon-flat.svg" width="72" height="72" alt="Creong app icon: a lion cub holding a crayon">
+      </picture>
+      <h1><span>Slow loading.</span> <span>Fiddly settings.</span> <span>Apps that lock up your notes.</span> <span>Take a bite out of all three.</span></h1>
+      <p class="lead">A fast, capable notes app. Everything you write stays yours.</p>
+      <a class="button" data-release-button href="server/">See the server setup guide</a>
+      <p class="status" data-release-status>Coming soon to iPhone, iPad, and Mac.</p>
+    </div>
+    <figure class="shot">
+      <picture>
+        <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="../assets/shots/editor-narrow-dark.png" width="1100" height="900">
+        <source media="(max-width: 600px)" srcset="../assets/shots/editor-narrow-light.png" width="1100" height="900">
+        <source media="(prefers-color-scheme: dark)" srcset="../assets/shots/editor-dark.png" width="1600" height="1160">
+        <img src="../assets/shots/editor-light.png" width="1600" height="1160" alt="A travel note titled “Three days in Tongyeong” in Creong’s Mac editor, with formatted headings, links, quotes, lists, and checkboxes.">
+      </picture>
+      <figcaption>Write with formatting visible in the Mac editor. The file is saved as Markdown.</figcaption>
+    </figure>
+  </div>
+
+  <section class="part" aria-labelledby="files">
+    <div class="wrap">
+      <div class="prose">
+        <h2 id="files">Your notes are files in your own folder</h2>
+        <p>Each note is a Markdown file. Open it in another editor anytime. Dates, status, and tags live in a hidden file beside the note, not in the text.</p>
+        <p>Include hidden files when you move or back up the folder.</p>
+      </div>
+      <div class="same">
+        <figure>
+          <div class="code"><pre tabindex="0" role="region" aria-label="Files stored in the folder"><code>내 노트/
+  .장보기.md.yaml
+  장보기.md
+  여행/
+    .옮겨 적은 문장.md.yaml
+    옮겨 적은 문장.md
+    .통영에서 사흘.md.yaml
+    통영에서 사흘.md
+    통영에서 사흘/
+      .배 시간.md.yaml
+      배 시간.md</code></pre></div>
+          <figcaption>Files on disk</figcaption>
+        </figure>
+        <figure class="shot">
+          <picture>
+            <source media="(prefers-color-scheme: dark)" srcset="../assets/shots/list-dark.png">
+            <img src="../assets/shots/list-light.png" width="264" height="240" loading="lazy" alt="The same folder in Creong’s note list, showing the travel folder and the grocery list.">
+          </picture>
+          <figcaption>The same folder in the app.</figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <section class="part" aria-labelledby="devices">
+    <div class="wrap split">
+      <div class="prose">
+        <h2 id="devices">Use it on iPhone, iPad, Mac, and in the terminal</h2>
+        <p>Pick up in the terminal where you left off in the app. Point the CLI at your folder to find and edit the same notes. Search by part of a title or by its Korean initial consonants.</p>
+        <div class="code"><pre tabindex="0" role="region" aria-label="Example terminal commands"><code>creong --root ~/"내 노트" find 'ㅌㅇ'
+creong --root ~/"내 노트" edit '장보기.md'
+creong --root ~/"내 노트" tui</code></pre></div>
+        <p><code>edit</code> opens a note in your usual editor. <code>tui</code> opens a list you can navigate with Vim-style keys.</p>
+      </div>
+      <figure class="shot">
+        <picture>
+          <source media="(prefers-color-scheme: dark)" srcset="../assets/shots/palette-dark.png">
+          <img src="../assets/shots/palette-light.png" width="1120" height="920" loading="lazy" alt="The Mac search panel shows notes above commands like New Note and Attach File.">
+        </picture>
+        <figcaption>Find notes and commands in one place on the Mac.</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section class="part" aria-labelledby="storage">
+    <div class="wrap">
+      <div class="prose">
+        <h2 id="storage">Choose where your notes live</h2>
+        <p>Choose one of three options for each vault. All work offline, and none needs a Creong account.</p>
+      </div>
+      <dl class="rows">
+        <div><dt>This device only</dt><dd>Keep everything in the folder you choose, without sending it anywhere.</dd></div>
+        <div><dt>iCloud Drive</dt><dd>Choose a folder in iCloud Drive and let the system sync it across your devices.</dd></div>
+        <div><dt>Self-hosted server</dt><dd>Sync only changed files with a server you run yourself. See the <a href="server/#install">Docker setup guide</a>.</dd></div>
+      </dl>
+    </div>
+  </section>
+
+  <section class="part" aria-labelledby="merge">
+    <div class="wrap">
+      <div class="prose">
+        <h2 id="merge">Merge edits from two devices</h2>
+        <p>With a self-hosted server, edits made on two devices come together in one note. Changes to different words can merge even on the same line. If you change the same word in two ways, Creong keeps both lines.</p>
+      </div>
+      <dl class="rows">
+        <div><dt>Edited on iPhone</dt><dd>There are two items on the agenda.</dd></div>
+        <div><dt>Edited on Mac</dt><dd>There are three items on the agenda.</dd></div>
+        <div><dt>Merged note</dt><dd>There are two items on the agenda.<br>There are three items on the agenda.</dd></div>
+      </dl>
+      <div class="prose">
+        <p>Creong does not merge notes rewritten on both devices, notes over 2 MB, or attachments. It saves a copy from the server so you can compare and choose.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="part" aria-labelledby="export">
+    <div class="wrap split">
+      <div class="prose">
+        <h2 id="export">Take your notes with you</h2>
+        <p>Export notes as Markdown, plain text, HTML, or PDF. You can also export a folder with attachments and properties. PDF export includes text, not attached images.</p>
+        <p>Import Markdown and HTML files as new notes. You can also import a folder exported from Notion as Markdown and CSV into a separate vault.</p>
+      </div>
+      <div class="prose">
+        <h2>Choose what Siri and AI tools can access</h2>
+        <p>Siri and Shortcuts are off by default. Turn them on separately for each device and vault.</p>
+        <p>Connect AI tools through MCP. They can see only the notes you select, and editing permission is granted per note. A tool that uses an external model may send those notes outside your device.</p>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-foot">
+  <div class="wrap">
+    <span>Creong</span>
+    <a href="server/">Server setup guide</a>
+    <a href="support/">Support</a>
+    <a href="privacy/">Privacy Policy</a>
+    <a href="../fonts/OFL.txt">Pretendard font license</a>
+  </div>
+</footer>
+</body>
+</html>

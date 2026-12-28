@@ -8,8 +8,11 @@
 <meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
 <meta name="theme-color" content="#171615" media="(prefers-color-scheme: dark)">
 <link rel="canonical" href="https://pages.y7k.kr/creong-home/">
+<link rel="alternate" hreflang="ko" href="https://pages.y7k.kr/creong-home/">
+<link rel="alternate" hreflang="en" href="https://pages.y7k.kr/creong-home/en/">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="ko_KR">
+<meta property="og:locale:alternate" content="en_US">
 <meta property="og:site_name" content="크레옹">
 <meta property="og:title" content="크레옹, 내 폴더에 남는 Markdown 노트 앱">
 <meta property="og:description" content="iPhone, iPad, Mac과 터미널에서 같은 폴더를 씁니다. 노트는 내 폴더에 파일 그대로 남습니다.">
@@ -22,13 +25,14 @@
 <link rel="icon" href="assets/cub-small.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
 <link rel="stylesheet" href="assets/site.css">
+<script type="module" src="assets/release.js"></script>
 </head>
 <body>
 <a class="skip" href="#main">본문으로 건너뛰기</a>
 <header class="site-head">
   <div class="wrap">
     <a class="name" href="./" aria-current="page">크레옹</a>
-    <nav aria-label="주요 메뉴"><a href="server/">서버 설치</a><a href="support/">지원</a></nav>
+    <nav aria-label="주요 메뉴"><a href="server/">서버 설치</a><a href="support/">지원</a><a href="en/" lang="en" hreflang="en">English</a></nav>
   </div>
 </header>
 
@@ -41,8 +45,8 @@
       </picture>
       <h1><span>느린 로딩도,</span> <span>복잡한 설정도,</span> <span>내 기록을 가두는 서비스도.</span> <span>다 물어뜯어 버려.</span></h1>
       <p class="lead">강력하고 빠른 노트 앱. 모든 기록은 온전히 당신의 것.</p>
-      <a class="button" href="server/">서버 설치 안내 보기</a>
-      <p class="status">iPhone, iPad, Mac용 앱은 출시 준비 중입니다.</p>
+      <a class="button" data-release-button href="server/">서버 설치 안내 보기</a>
+      <p class="status" data-release-status>iPhone, iPad, Mac용 앱은 출시 준비 중입니다.</p>
     </div>
     <figure class="shot">
       <picture>

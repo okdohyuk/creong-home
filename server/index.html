@@ -8,8 +8,11 @@
 <meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
 <meta name="theme-color" content="#171615" media="(prefers-color-scheme: dark)">
 <link rel="canonical" href="https://pages.y7k.kr/creong-home/server/">
+<link rel="alternate" hreflang="ko" href="https://pages.y7k.kr/creong-home/server/">
+<link rel="alternate" hreflang="en" href="https://pages.y7k.kr/creong-home/en/server/">
 <meta property="og:type" content="article">
 <meta property="og:locale" content="ko_KR">
+<meta property="og:locale:alternate" content="en_US">
 <meta property="og:site_name" content="크레옹">
 <meta property="og:title" content="크레옹 셀프호스트 서버 설치 안내">
 <meta property="og:description" content="Docker로 서버를 설치하고 HTTPS로 앱과 연결합니다. 업데이트와 백업까지 안내합니다.">
@@ -29,7 +32,7 @@
 <header class="site-head">
   <div class="wrap">
     <a class="name" href="../">크레옹</a>
-    <nav aria-label="주요 메뉴"><a href="./" aria-current="page">서버 설치</a></nav>
+    <nav aria-label="주요 메뉴"><a href="./" aria-current="page">서버 설치</a><a href="../en/server/" lang="en" hreflang="en">English</a></nav>
   </div>
 </header>
 
@@ -117,7 +120,8 @@ volumes:
       <p>먼저 <a href="#backup">백업</a>한 뒤 <code>compose.yaml</code>이 있는 폴더에서 실행합니다.</p>
       <div class="code" data-copy="업데이트 명령"><pre tabindex="0" role="region" aria-label="업데이트 명령"><code>docker compose pull &amp;&amp; docker compose up -d</code></pre></div>
       <p>앱을 업데이트한 뒤 서버 버전이 오래됐으면 앱이 알려 줍니다. 서버를 업데이트하기 전에도 동기화는 계속됩니다.</p>
-      <p>태그를 <code>:1.0.0</code>처럼 고정했다면 <code>compose.yaml</code>의 태그부터 새 버전으로 바꾸세요.</p>
+      <p>서버 1.1.0이 나오면 <code>:1</code> 태그는 그대로 두고 <code>docker compose pull</code>만 해도 1.1 이미지를 받습니다. 실행 중인 서버에는 <code>docker compose up -d</code>를 해야 적용됩니다. 태그를 <code>:1.0.0</code>처럼 고정했다면 <code>compose.yaml</code>의 태그부터 새 버전으로 바꾸세요.</p>
+      <p>1.1에서 1.0으로 돌아가려면 업데이트 전에 만든 백업이 필요합니다. 1.1을 멈추고 그 백업으로 복원하세요. 이미지 태그만 바꾸면 1.0이 1.1에서 바뀐 휴지통 기록을 읽지 못할 수 있습니다.</p>
     </section>
 
     <section id="backup" aria-labelledby="backup-title">
@@ -135,7 +139,12 @@ tar tzf creong-backup.tgz &gt; /dev/null &amp;&amp; docker run --rm -i -v creong
 docker compose start</code></pre></div>
 
       <h3>지운 노트와 저장 한도</h3>
-      <p>앱에서 지운 노트는 서버 휴지통으로 옮겨집니다. 서버는 노트의 옛 본문을 자동으로 지우지 않아서 쓸수록 저장 공간이 늘어납니다. 파일이 100,000개 또는 20 GiB를 넘으면 새 업로드를 거절합니다.</p>
+      <p>서버 1.0은 지운 파일을 서버 휴지통에 보관합니다. 휴지통을 자동으로 비우거나, 쓰지 않는 옛 파일 데이터를 회수하지는 않습니다. 기본 20 GiB 또는 서로 다른 파일 100,000개 한도를 넘기는 새 업로드는 거절합니다.</p>
+      <h4>서버 1.1부터 (출시 예정)</h4>
+      <p>휴지통 보관 기간은 기본 30일입니다. <code>environment</code>에 <code>CREONG_V2_TRASH_RETENTION_DAYS</code>를 추가해 바꿀 수 있습니다. <code>0</code>이면 자동으로 비우지 않습니다. 이미 휴지통에 있던 파일은 업그레이드한 뒤부터 보관 기간을 새로 셉니다.</p>
+      <p>어느 노트에서도 쓰지 않고 휴지통에도 남아 있지 않은 옛 파일은 서버가 찾아낸 뒤 기본 30일이 지나면 지웁니다. 서버를 다시 시작하면 이 30일을 새로 셉니다. <code>CREONG_V2_GC_GRACE_DAYS</code>로 이 기간을 바꾸거나 <code>CREONG_V2_GC=0</code>으로 옛 파일 자동 삭제를 끌 수 있습니다.</p>
+      <p>오래 연결하지 않은 기기에서 고친 노트는 수정 전 파일을 서버가 이미 지웠다면 자동으로 합치지 못해 충돌로 남을 수 있습니다. 휴지통 보관 기간보다 오래 연결하지 않은 기기는 지운 노트를 다시 올릴 수도 있습니다.</p>
+      <p>서버 토큰으로 <code>GET /v2/usage</code>를 호출하면 현재 사용량과 한도를 확인할 수 있습니다. 영구 삭제한 파일은 서버 휴지통에서 복원할 수 없으니 업그레이드 전에 백업하세요.</p>
     </section>
   </article>
 </main>
