@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /creong-home/
+Sitemap: https://pages.y7k.kr/creong-home/sitemap.xml
